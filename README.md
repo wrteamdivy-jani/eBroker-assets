@@ -29,5 +29,5 @@ Presentation images, listed in page order.
 | 21a-button-get-ebroker | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/R1K2ZJD.webp |
 | 21b-button-live-demo | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/1rJTvDJ.webp |
 | 22-review | 1848x6275 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/nVTStS4.webp |
-| 23-feedback | 924x627 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/mcRR9BB.gif |
+| 23-feedback | 924x627 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/A6rg6Pi.gif |
 | 24-license | 1848x1399 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/0RDOUAa.webp |
