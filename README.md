@@ -14,11 +14,11 @@ Presentation images, listed in page order.
 | 08-ai-listing-creation | 1848x7996 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/Dx7oICA.webp |
 | 09-location-intelligence | 1848x2416 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/vz3is5M.webp |
 | 10-property-listings | 1848x5102 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/2LIGzhm.webp |
-| 10.1-360-tour-gif | 740x531 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/FlZiWyQ.gif |
+| 10.1-360-tour-gif | 740x531 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/xWSt54a.gif |
 | 11-decision-tools | 1848x4131 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/AfOb1V7.webp |
 | 12-agent-ecosystem | 1848x10798 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/ocJxa7z.webp |
 | 13-agent-growth | 1848x4489 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/VhrLg5t.webp |
-| 14-responsive-visuals | 924x1329 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/IIGpTTN.gif |
+| 14-responsive-visuals | 924x1329 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/9I9Cm19.gif |
 | 15-seo-discoverability | 1848x4114 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/0IAaqWZ.webp |
 | 16-leads-appointments | 1848x7012 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/kr6Fql6.webp |
 | 17-payment-options | 1848x1886 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/UkMQqYI.webp |
@@ -29,5 +29,5 @@ Presentation images, listed in page order.
 | 21a-button-get-ebroker | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/R1K2ZJD.webp |
 | 21b-button-live-demo | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/1rJTvDJ.webp |
 | 22-review | 1848x6275 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/nVTStS4.webp |
-| 23-feedback | 924x627 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/KCqtNyK.gif |
+| 23-feedback | 924x627 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/mcRR9BB.gif |
 | 24-license | 1848x1399 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/0RDOUAa.webp |
