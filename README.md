@@ -27,7 +27,7 @@ Index of the eBroker presentation images in the current section order. GIF rows 
 | 20 | Review | WebP | 1848x5805 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/TTR07aw.webp |
 | 21 | Setup Support | WebP | 1848x2829 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/oxUZZ4y.webp |
 | 22 | Build Vision | WebP | 1848x1635 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/YlvNlGX.webp |
-| 22.1a | Buttons - Documentation | WebP | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/r0Hiv6G.webp |
-| 22.1b | Buttons - Support | WebP | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/B4JEqGi.webp |
+| 22.1a | Buttons - Get eBroker | WebP | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/r0Hiv6G.webp |
+| 22.1b | Buttons - Explore Live Demo | WebP | 924x412 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/B4JEqGi.webp |
 | 23 | License | WebP | 1848x1396 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/jVgVSz7.webp |
 | 24 | Feedback (GIF) | GIF | 924x627 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/A6rg6Pi.gif |
