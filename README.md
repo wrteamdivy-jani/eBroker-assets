@@ -6,10 +6,10 @@ Index of the eBroker presentation images in the current section order. GIF rows 
 |---|---|---|---|---|
 | 1 | Introduction | WebP | 1848x2840 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/gw37NM8.webp |
 | 2 | Market Challenge | WebP | 1848x3118 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/x4wNFCA.webp |
-| 3 | Meet eBroker | WebP | 1848x2303 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/YVJEofM.webp |
+| 3 | Meet eBroker | WebP | 1848x2303 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/eAO7IdB.webp |
 | 4 | Built for Business | WebP | 1848x2969 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/2aK9uMT.webp |
 | 5 | Revenue Model | WebP | 1848x6892 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/jF6ZREt.webp |
-| 6 | Why eBroker | WebP | 1848x3209 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/bLm8Puh.webp |
+| 6 | Why eBroker | WebP | 1848x3209 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/w4kEdWG.webp |
 | 7 | AI Listing Creation | WebP | 1848x7996 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/9PlaNoO.webp |
 | 8 | SEO & Organic Discoverability | WebP | 1848x4114 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/j17NqRd.webp |
 | 9 | Payment Options | WebP | 1848x1790 | https://cdn.jsdelivr.net/gh/wrteamdivy-jani/eBroker-assets@main/pxfl6RI.webp |
